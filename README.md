@@ -14,7 +14,7 @@ This repository hosts the canonical institutional website for **Waveframe Labs**
 | Surface | Responsibility |
 | --- | --- |
 | `waveframelabs.org` | Research institution, frameworks, publications, open technical record, and institutional updates |
-| `waveframelabs.com` | Waveframe product, onboarding, documentation, pricing, Cloud, Console, and commercial operations |
+| [Ledger evaluation](https://github.com/Waveframe-Labs/waveframe-ledger-evaluation) | Public download and setup instructions for the local repository-policy preview |
 | GitHub organization | Source repositories, releases, implementation evidence, and developer entry points |
 
 The `.org` site may explain how research becomes operational infrastructure, but it is not the product landing page.
