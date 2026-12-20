@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resources · Waveframe Labs</title>
+  <meta name="description" content="Curated resources on AI agent authorization, policy engines, execution governance, provenance, and related standards, maintained by Waveframe Labs.">
+  <link rel="canonical" href="https://waveframelabs.org/resources.html"><link rel="icon" type="image/png" sizes="96x96" href="assets/brand/favicon-96x96.png"><meta name="theme-color" content="#070707"><link rel="stylesheet" href="assets/institutional.css">
+  <meta property="og:site_name" content="Waveframe Labs">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Waveframe Labs">
+  <meta property="og:description" content="Independent research for trustworthy AI work.">
+  <meta property="og:image" content="https://waveframelabs.org/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Waveframe Labs">
+  <meta name="twitter:description" content="Independent research for trustworthy AI work.">
+  <meta name="twitter:image" content="https://waveframelabs.org/assets/og.png">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-shell"><a class="site-brand" href="index.html"><img src="assets/brand/canon_wf_logo_mark_transparent.png" alt=""><span>Waveframe Labs</span></a><nav class="site-nav" aria-label="Primary navigation"><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="tools.html">Open Source</a><a href="updates.html">Updates</a><a href="resources.html" aria-current="page">Resources</a><a href="about.html">About</a><a class="product-link" href="https://github.com/Waveframe-Labs/waveframe-ledger-evaluation">Ledger evaluation ↗</a></nav></div></header>
+<main id="main">
+  <section class="page-hero"><div class="shell"><p class="eyebrow">Resources</p><h1>The field around the work.</h1><p class="lede">Waveframe Labs works on one problem: whether a proposed action is authorized to execute, decided against what a human actually approved, with evidence that survives inspection. These are the standards, specifications, and neighboring systems that problem sits among. Inclusion is not endorsement; each entry says why it is here.</p></div></section>
+  <section class="section"><div class="shell prose-grid"><aside><p class="eyebrow">Agent protocols</p></aside><div class="prose">
+  <h2>How agents connect and act</h2>
+  <dl class="fact-list">
+  <div class="fact"><dt><a href="https://modelcontextprotocol.io/">Model Context Protocol</a></dt><dd>The open protocol connecting AI applications to tools and data. Its authorization specification is where tool-level permission is being standardized; Waveframe's work begins where a tool call needs an authority decision, not just a connection.</dd></div>
+  <div class="fact"><dt><a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/">OWASP Top 10 for LLM Applications</a></dt><dd>The community catalog of LLM application risks, including excessive agency. Useful threat vocabulary for why execution boundaries need deterministic checks rather than model self-restraint.</dd></div>
+  </dl>
+  <h2>Policy engines and authorization</h2>
+  <dl class="fact-list">
+  <div class="fact"><dt><a href="https://www.openpolicyagent.org/">Open Policy Agent</a></dt><dd>The widely deployed general-purpose policy engine. OPA evaluates policies you write in Rego; Waveframe Ledger focuses on the prior question of whether the enforced policy provably matches the approved source text.</dd></div>
+  <div class="fact"><dt><a href="https://www.cedarpolicy.com/">Cedar</a></dt><dd>Amazon's authorization policy language, designed for analyzable, formally verified policies. A reference point for what machine-checkable authority looks like.</dd></div>
+  <div class="fact"><dt><a href="https://csrc.nist.gov/pubs/sp/800/207/final">NIST SP 800-207, Zero Trust Architecture</a></dt><dd>The reference architecture for per-request, identity- and context-based authorization. The same instinct applied to agent actions: no ambient authority, every consequential action evaluated.</dd></div>
+  </dl>
+  <h2>Provenance and evidence</h2>
+  <dl class="fact-list">
+  <div class="fact"><dt><a href="https://in-toto.io/">in-toto</a></dt><dd>A framework for securing the integrity of software supply chains with signed attestations about each step. Adjacent evidence discipline: who did what, under which authorization, verifiable afterward.</dd></div>
+  <div class="fact"><dt><a href="https://slsa.dev/">SLSA</a></dt><dd>Supply-chain Levels for Software Artifacts. Provenance requirements for build systems; a model for graded, checkable claims about how an artifact came to exist.</dd></div>
+  <div class="fact"><dt><a href="https://www.sigstore.dev/">Sigstore</a></dt><dd>Keyless signing and transparency logs for software artifacts. Waveframe's signing work authenticates the approver and protects the recorded approval from edits; transparency-log infrastructure is the neighboring approach to proving when.</dd></div>
+  </dl>
+  <h2>Governance frameworks</h2>
+  <dl class="fact-list">
+  <div class="fact"><dt><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework</a></dt><dd>The voluntary framework for mapping, measuring, and managing AI risk. Waveframe addresses the enforcement slice: turning governance intent into decisions a runtime can check.</dd></div>
+  <div class="fact"><dt><a href="https://artificialintelligenceact.eu/">EU AI Act</a></dt><dd>The European Union's risk-based AI regulation, including record-keeping and human-oversight duties for high-risk systems. The regulatory direction makes auditable authority more than an engineering preference.</dd></div>
+  </dl>
+  <h2>Waveframe's own record</h2>
+  <p>Publications are archived on <a href="publications.html">Zenodo</a> under Shawn C. Wright / Waveframe Labs, with an <a href="https://orcid.org/0009-0006-6043-9295">ORCID record</a> for the founder. Source, releases, and the public Ledger evaluation live on <a href="https://github.com/Waveframe-Labs">GitHub</a>. To cite the work, use the DOI on the relevant Zenodo record; software citations are in each repository.</p>
+  </div></div></section>
+</main>
+<footer class="site-footer"><div class="shell"><div class="footer-grid"><div class="footer-brand"><a class="site-brand" href="index.html"><img src="assets/brand/canon_wf_logo_mark_transparent.png" alt=""><span>Waveframe Labs</span></a><p>Independent research on reproducible, governable, and accountable AI-assisted work.</p></div><div class="footer-column"><h3>Research</h3><a href="ari.html">ARI</a><a href="awo.html">AWO</a><a href="doctrine.html">Neurotransparency</a><a href="cri-core.html">CRI-CORE</a></div><div class="footer-column"><h3>Record</h3><a href="publications.html">Publications</a><a href="updates.html">Updates</a><a href="https://github.com/Waveframe-Labs">GitHub</a></div><div class="footer-column"><h3>Organization</h3><a href="mailto:swright@waveframelabs.org">Contact</a><a href="https://github.com/Waveframe-Labs/waveframe-ledger-evaluation">Ledger evaluation ↗</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Waveframe Labs</span><span>Independent research organization</span></div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
